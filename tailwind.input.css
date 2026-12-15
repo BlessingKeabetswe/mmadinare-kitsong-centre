@@ -1,0 +1,19 @@
+@import "tailwindcss" source(none);
+@import "./styles.css";
+@import "./about.css";
+@import "./services.css";
+@import "./contact.css";
+@source "./index.html";
+@source "./about.html";
+@source "./services.html";
+@source "./contact.html";
+@source "./script.js";
+@theme {
+  --color-mascom-yellow: #ffe500;
+  --color-mascom-red: #df2027;
+  --color-ink: #171717;
+  --color-paper: #fbfaf6;
+  --color-muted: #65655f;
+  --font-sans: "DM Sans", Arial, sans-serif;
+  --font-display: "Manrope", Arial, sans-serif;
+}

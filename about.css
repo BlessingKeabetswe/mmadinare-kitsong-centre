@@ -1,0 +1,73 @@
+/* About page: the homepage's visual language, with space for genuine photography. */
+@layer components {
+  .nav-link[aria-current="page"]::after { width:100%; }
+  #mobile-navigation [aria-current="page"] { color:#171717; text-decoration:underline; text-decoration-color:#df2027; text-underline-offset:7px; }
+  .about-text-link:hover { text-decoration:underline; text-underline-offset:4px; }
+  .about-page .motion-toggle { min-height:32px; }
+  .about-hero { position:relative; overflow:hidden; border-top:3px solid #ffe500; background:linear-gradient(115deg,#fbfaf6 50%,#fffbe3); }
+  .about-title { font-size:clamp(58px,6.1vw,82px); line-height:1.025; }
+  .about-hero-photo { position:relative; min-width:0; padding:12px 12px 0; }
+  .about-hero-photo::before { content:''; position:absolute; inset:32px -4px 65px 38px; border-radius:15px; background:#ffe500; transform:rotate(4deg); }
+  .about-photo-stage { position:relative; perspective:1200px; }
+  .about-photo-drift { transform-style:preserve-3d; }
+  .about-photo { position:relative; overflow:hidden; border:1px solid #deddd4; border-radius:12px; background:#fff; }
+  .about-photo-exterior { box-shadow:0 18px 40px #17171712; transform:rotateX(var(--photo-rx,0deg)) rotateY(var(--photo-ry,0deg)) rotateZ(-2deg); transition:transform 220ms ease-out; }
+  .about-photo-media { position:relative; overflow:hidden; aspect-ratio:6/5; background:#f1f0e9; }
+  .about-photo-exterior .about-photo-media { aspect-ratio:6/5.5; }
+  .about-photo-workspace .about-photo-media { aspect-ratio:8/7; }
+  .about-photo-team { display:flex; flex-direction:column; border:0; border-radius:0; }
+  .about-photo-team .about-photo-media { flex:1; min-height:350px; aspect-ratio:4/3; }
+  .about-photo-media>img { display:block; width:100%; height:100%; position:absolute; inset:0; object-fit:cover; }
+  .photo-placeholder { display:flex; position:absolute; inset:0; flex-direction:column; align-items:center; justify-content:center; gap:16px; padding:48px 24px; background:linear-gradient(140deg,#f1f0e9,#e7e6dc); text-align:center; }
+  .about-photo-workspace .photo-placeholder { background:linear-gradient(140deg,#f7f4e8,#eeebdf); }
+  .about-photo-team .photo-placeholder { background:linear-gradient(140deg,#eeede6,#e6e5db); }
+  .photo-placeholder::before { content:''; position:absolute; inset:20px; border:1px solid #17171712; border-radius:3px; pointer-events:none; }
+  .photo-slot-number { position:absolute; top:35px; left:35px; font-size:9px; font-weight:700; letter-spacing:.15em; color:#65655f; }
+  .photo-camera { width:32px; height:32px; color:#77766a; stroke-width:1.2; }
+  .photo-placeholder-title { font-family:var(--font-display); font-size:clamp(25px,2.7vw,35px); font-weight:800; letter-spacing:-.045em; line-height:1.14; color:#77766a; }
+  .photo-placeholder-note { font-size:11px; color:#65655f; line-height:1.6; }
+  .photo-corner { position:absolute; width:16px; height:16px; border-color:#a4a292; border-style:solid; }
+  .photo-corner-tl { top:20px; left:20px; border-width:1px 0 0 1px; }
+  .photo-corner-br { bottom:20px; right:20px; border-width:0 1px 1px 0; }
+  .about-photo-caption { display:flex; justify-content:space-between; align-items:center; gap:12px; min-height:60px; padding:17px 23px; font-size:9px; font-weight:700; letter-spacing:.07em; background:white; }
+  .photo-caption-dot { width:7px; height:7px; border-radius:50%; background:#df2027; flex-shrink:0; }
+  .about-purpose-strip>p { display:flex; align-items:center; justify-content:center; gap:12px; min-height:80px; padding:20px 12px; font-size:14px; font-weight:700; }
+  .about-purpose-strip>p+p { border-left:1px solid #17171720; }
+  .about-purpose-strip .icon { width:22px; height:22px; flex-shrink:0; }
+  .about-audience-card { display:flex; flex-direction:column; border:1px solid #e3e2d9; border-radius:12px; background:#fbfaf6; padding:28px; transition:border-color 180ms,background 180ms; }
+  .about-audience-card:hover,.about-audience-card:focus-within { background:#fffdf0; border-color:#cabb33; }
+  .about-audience-card h3 { font-family:var(--font-display); font-weight:800; font-size:21px; letter-spacing:-.035em; line-height:1.3; margin-top:28px; }
+  .about-audience-card p { margin-top:15px; margin-bottom:26px; color:#65655f; font-size:15px; line-height:1.85; }
+  .about-audience-card .link-arrow { justify-content:space-between; margin-top:auto; padding-top:18px; border-top:1px solid #17171712; font-size:13px; }
+  .about-audience-card .link-arrow svg { flex-shrink:0; }
+  .about-principle { display:grid; grid-template-columns:32px 1fr 26px; gap:18px; padding-block:28px; border-top:1px solid #deddd4; }
+  .about-principle:first-child { padding-top:5px; border-top:0; }
+  .about-principle-number { font-family:var(--font-display); color:#767568; font-size:12px; font-weight:700; padding-top:6px; }
+  .about-principle h3 { font-family:var(--font-display); font-size:20px; font-weight:800; letter-spacing:-.03em; }
+  .about-principle p { font-size:15px; line-height:1.85; color:#65655f; margin-top:12px; }
+  .about-principle>.icon { width:23px; height:23px; margin-top:3px; }
+}
+
+/* Only the exterior photograph moves in depth; body text and controls stay still. */
+.motion-enabled [data-motion-scene].is-in-view .about-photo-drift { animation:scene-breathe 8s ease-in-out infinite; }
+.motion-paused .about-photo-drift { animation-play-state:paused !important; }
+.motion-paused .about-photo-exterior { transform:rotateZ(-2deg); }
+[data-motion-scene]:not(.is-in-view) .about-photo-drift { animation-play-state:paused; }
+
+@media(max-width:767px) {
+  .about-hero-photo { max-width:520px; width:100%; margin-inline:auto; }
+  .about-photo-team .about-photo-media { min-height:300px; }
+  .about-principle { grid-template-columns:26px 1fr 22px; gap:12px; }
+  .about-audience-card { padding:25px; }
+}
+@media(max-width:639px) {
+  .about-purpose-strip>p { justify-content:flex-start; min-height:64px; padding-inline:0; }
+  .about-purpose-strip>p+p { border-left:0; border-top:1px solid #17171720; }
+  .about-hero-photo { padding-inline:6px; }
+  .photo-placeholder { gap:13px; }
+  .photo-slot-number { top:30px; left:30px; font-size:8px; }
+  .about-photo-caption { padding-inline:18px; font-size:8px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .about-photo-exterior { transform:rotateZ(-2deg) !important; }
+}

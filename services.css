@@ -1,0 +1,38 @@
+/* Services extend the same type, palette and real-photo frames as the About page. */
+@layer components {
+  .services-title { font-size:clamp(51px,5.6vw,78px); line-height:1.035; }
+  .services-hero-frame .about-photo-media { aspect-ratio:6/5; }
+  .services-detail-card>h3 { font-size:22px; }
+  .services-detail-card>p { font-size:15px; line-height:1.85; }
+  .services-detail-card>ul { font-size:14px; line-height:1.75; }
+  .service-preparation { margin-bottom:24px; border-top:1px solid #e6e4da; border-bottom:1px solid #e6e4da; }
+  .service-preparation summary { display:flex; align-items:center; justify-content:space-between; gap:15px; min-height:52px; padding-block:14px; font-size:13px; font-weight:700; list-style:none; }
+  .service-preparation summary::-webkit-details-marker { display:none; }
+  .service-preparation summary .icon { flex-shrink:0; transition:transform 180ms; }
+  .service-preparation[open] summary .icon { transform:rotate(45deg); }
+  .service-preparation ul { display:grid; gap:12px; padding-bottom:19px; font-size:13px; color:#65655f; line-height:1.85; }
+  .service-preparation li { position:relative; padding-left:14px; }
+  .service-preparation li::before { position:absolute; content:''; top:10px; left:0; width:4px; height:4px; background:#a69728; }
+  .services-detail-card .service-action { border:0; padding-top:0; min-height:44px; font-size:13px; }
+  .services-detail-card .service-action>span { flex-shrink:0; }
+  .services-essentials-list { display:flex; flex-direction:column; justify-content:center; border-left:1px solid #ffffff20; }
+  .services-essentials-list>div { display:grid; grid-template-columns:24px 1fr 24px; gap:17px; padding-block:24px; border-bottom:1px solid #ffffff20; }
+  .services-essentials-list>div:first-child { padding-top:0; }
+  .services-essentials-list>div>span { font-size:10px; font-weight:700; color:#ffe500; padding-top:5px; }
+  .services-essentials-list h3 { font-family:var(--font-display); font-size:19px; font-weight:700; line-height:1.4; letter-spacing:-.03em; }
+  .services-essentials-list>div p { margin-top:10px; font-size:14px; line-height:1.85; color:#ffffffb3; }
+  .services-essentials-list>div>.icon { width:22px; height:22px; color:#ffe500; margin-top:3px; }
+  .services-essentials-list>p { margin-top:24px; }
+  .services-gallery-photo .about-photo-media { aspect-ratio:4/3; }
+  .services-gallery-photo .photo-placeholder-title { font-size:clamp(26px,3vw,37px); }
+  .services-page #service-catalogue { scroll-margin-top:12px; }
+  .services-page .services-detail-card { scroll-margin-top:125px; }
+}
+@media(max-width:1023px) {
+  .services-essentials-list { border-left:0; border-top:1px solid #ffffff20; }
+}
+@media(max-width:767px) {
+  .services-hero-photo { max-width:520px; margin-inline:auto; }
+  .services-detail-card>h3 { font-size:21px; }
+  .services-essentials-list>div { gap:12px; }
+}

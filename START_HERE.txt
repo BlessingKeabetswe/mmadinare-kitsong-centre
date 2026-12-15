@@ -1,0 +1,30 @@
+MMADINARE KITSONG CENTRE — COMPLETE WEBSITE
+
+1. Right-click the ZIP and select Extract All.
+2. Open the extracted folder. Double-click index.html.
+3. Keep the other HTML files, tailwind.css, script.js, favicon.svg and photos folder together.
+
+Pages: index.html, about.html, services.html and contact.html.
+The four Mmadinare_Kitsong_*.html files are alternate previews with CSS and JavaScript included.
+Their navigation opens the matching editable pages included in this same folder.
+
+No installation or build step is needed to use the supplied site.
+Google Fonts is optional; the site uses system fonts when offline.
+
+CONTACT ACTIONS
+Phone: +267 76 662 888
+Email: kozushasecretaries@gmail.com
+These were provided in the supplied screenshot of the centre's Facebook page.
+The WhatsApp links use the same supplied number. WhatsApp requires an active account for that number.
+Call links use your device's dialler. Email links require an email application.
+Opening a draft does not send it: review and send it yourself in your email or WhatsApp application.
+There is no booking backend, payment processing or file upload in this static website.
+The map action opens a labelled search, not an invented exact location. Call to confirm directions and hours.
+
+REAL PHOTOS
+The marked photo spaces are intentional. See photos/README.md to replace them with genuine photos.
+Keep real photos in the photos folder when sharing or uploading the site.
+
+EDITING AND CHECKING
+See README.md for the Tailwind build instructions.
+If Node.js is installed, run node validate.mjs from this folder to check the delivered pages and links.

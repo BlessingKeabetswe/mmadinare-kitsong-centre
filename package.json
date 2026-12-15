@@ -1,0 +1,7 @@
+{
+  "name": "mmadinare-kitsong-homepage",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs", "dev": "node serve.mjs" },
+  "devDependencies": { "@tailwindcss/postcss": "4.2.1", "tailwindcss": "4.2.1", "postcss": "8.5.23" }
+}

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffe500">
+  <meta name="description" content="Explore business registration, graphic design, printing, business support, internet assistance and mobile service enquiries at Mmadinare Kitsong Centre.">
+  <title>Services | Mmadinare Kitsong Centre</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tailwind.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="services-page about-page bg-paper font-sans text-ink antialiased selection:bg-mascom-yellow selection:text-ink">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-up-right" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-company" viewBox="0 0 24 24"><path d="M4 21V5l8-3v19M12 8h8v13M2 21h20M7 7h2m-2 4h2m-2 4h2m6-3h2m-2 4h2"/></symbol>
+    <symbol id="i-document" viewBox="0 0 24 24"><path d="M14 3H5v18h14V8l-5-5Zm0 0v5h5M8 12h8m-8 4h5"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2 8a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0M8.5 16a5.5 5.5 0 0 1 7 0"/><circle cx="12" cy="20" r=".7"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 6h4l2-3h4l2 3h4v14H4z"/><circle cx="12" cy="12" r="4"/></symbol>
+    <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M3 21v-4a6 6 0 0 1 12 0v4M16 4a3 3 0 0 1 0 6m2 4a5 5 0 0 1 3 5v2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4V8h16v9h-3M7 14h10v7H7zM16 11h1"/></symbol>
+    <symbol id="i-design" viewBox="0 0 24 24"><path d="m12 3 9 9-9 9-9-9 9-9ZM3 12h18M12 3v18"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 5h4m-3 14h2"/></symbol>
+  </defs></svg>
+
+  <div class="bg-ink text-white"><div class="site-container flex min-h-10 flex-wrap items-center justify-between gap-x-4 gap-y-2 py-2 text-[10px] font-medium tracking-wide sm:text-[11px]">
+    <span class="flex items-center gap-2"><svg class="icon h-3.5 w-3.5 text-mascom-yellow" aria-hidden="true"><use href="#i-pin"/></svg>Local support. Mmadinare, Botswana.</span>
+    <div class="flex items-center gap-4"><span class="text-white/65">Design preview</span><span class="h-3 w-px bg-white/20" aria-hidden="true"></span><button id="motion-toggle" type="button" class="motion-toggle flex items-center gap-2" aria-pressed="false" aria-label="Turn animations on"><span class="motion-bars" aria-hidden="true"><i></i><i></i><i></i></span><span id="motion-label">Motion off</span></button></div>
+  </div></div>
+  <header id="site-header" class="sticky top-0 z-50 border-b border-ink/8 bg-paper/95 backdrop-blur-lg">
+    <div class="site-container flex min-h-22 items-center justify-between gap-6">
+      <a class="brand flex shrink-0 items-center gap-3" href="index.html" aria-label="Mmadinare Kitsong Centre home"><span class="brand-mark" aria-hidden="true">mk<span></span></span><span class="font-display text-[17px] font-extrabold leading-none tracking-[-.7px] sm:text-[21px]">mmadinare.<span class="mt-1.5 block font-sans text-[8px] font-semibold tracking-[.25em] sm:text-[9px]">KITSONG CENTRE</span></span></a>
+      <nav class="hidden items-center gap-7 text-[14px] font-semibold lg:flex" aria-label="Main navigation"><a class="nav-link" href="services.html" aria-current="page">Services</a><a class="nav-link" href="index.html#how-it-works">How it works</a><a class="nav-link" href="about.html">Our centre</a><a class="nav-link" href="index.html#questions">FAQs</a><a class="nav-link" href="contact.html">Contact</a></nav>
+      <a class="btn btn-dark hidden sm:inline-flex" href="contact.html#enquiry">Let's get started <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+      <button id="menu-toggle" type="button" class="flex h-11 w-11 flex-col items-center justify-center gap-1.5 rounded-full border border-ink/15 lg:hidden" aria-expanded="false" aria-controls="mobile-navigation" aria-label="Open menu"><span class="menu-line h-px w-4 bg-ink"></span><span class="menu-line h-px w-4 bg-ink"></span></button>
+    </div>
+    <nav id="mobile-navigation" class="border-t border-ink/10 bg-paper px-6 py-5 lg:hidden" aria-label="Mobile navigation" hidden><div class="mx-auto flex max-w-7xl flex-col gap-1"><a href="services.html" aria-current="page">Services</a><a href="index.html#how-it-works">How it works</a><a href="about.html">Our centre</a><a href="index.html#questions">FAQs</a><a href="contact.html">Contact</a><a href="contact.html#enquiry">Let's get started &nearr;</a></div></nav>
+  </header>
+
+  <main id="main">
+    <section id="services-home" class="about-hero services-hero">
+      <div class="site-container">
+        <nav class="pt-7 text-[12px] text-muted" aria-label="Breadcrumb"><ol class="flex items-center gap-3"><li><a class="about-text-link" href="index.html">Home</a></li><li aria-hidden="true">/</li><li aria-current="page">Services</li></ol></nav>
+        <div class="grid items-center gap-12 pt-10 pb-14 sm:pt-12 sm:pb-18 lg:min-h-150 lg:grid-cols-[1.05fr_1fr] lg:gap-16">
+          <div class="relative z-10">
+            <p class="eyebrow hero-enter flex items-center gap-2.5"><span class="h-2 w-2 bg-mascom-red" aria-hidden="true"></span>PRACTICAL HELP. RIGHT HERE.</p>
+            <h1 class="services-title hero-enter mt-6 font-display font-extrabold tracking-[-.065em]" style="--enter-delay:80ms">Your ideas.<br>Our helping<br><span class="highlight-word">hand.<svg viewBox="0 0 250 18" aria-hidden="true"><path d="M5 12Q125-3 245 7"/></svg></span></h1>
+            <p class="hero-enter mt-8 max-w-105 text-[16px] leading-[1.9] text-muted" style="--enter-delay:160ms">Start a business. Create something that stands out. Get your everyday documents and digital tasks done. Find your next step at Mmadinare Kitsong Centre.</p>
+            <div class="hero-enter mt-8 flex flex-wrap items-center gap-5" style="--enter-delay:240ms"><a class="btn btn-yellow" href="#service-catalogue">Find your service <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="link-arrow" href="contact.html#enquiry">Not sure? Ask us <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-up-right"/></svg></a></div>
+            <p class="hero-enter mt-7 text-[12px] leading-relaxed text-muted" style="--enter-delay:320ms">Choose a service. Confirm the details. Take the next step.</p>
+          </div>
+          <div class="about-hero-photo hero-enter" style="--enter-delay:160ms"><div class="about-photo-stage" data-motion-scene><div class="about-photo-drift">
+            <figure class="about-photo about-photo-exterior services-hero-frame" data-photo-tilt aria-labelledby="services-hero-caption">
+    <div class="about-photo-media">
+      <!-- REAL PHOTO SLOT 04: replace the following .photo-placeholder div and its contents with:
+      <img src="photos/services-counter.jpg" alt="Describe the real photo here" width="1200" height="900" fetchpriority="high">
+      Keep the media wrapper and caption. Use a genuine photo with permission. -->
+      <div class="photo-placeholder"><span class="photo-slot-number" aria-hidden="true">04 / SERVICE COUNTER</span><svg class="icon photo-camera" aria-hidden="true"><use href="#i-camera"/></svg><p class="photo-placeholder-title">A little help.<br>A big next step.</p><span class="photo-placeholder-note">Space for a real service counter photo</span><span class="photo-corner photo-corner-tl" aria-hidden="true"></span><span class="photo-corner photo-corner-br" aria-hidden="true"></span></div>
+    </div>
+    <figcaption id="services-hero-caption" class="about-photo-caption"><span>YOUR LOCAL DIGITAL & BUSINESS HUB</span><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-up-right"/></svg></figcaption>
+  </figure>
+          </div></div><p class="mt-5 flex items-center gap-2 text-[12px] font-medium text-muted"><span class="h-px w-7 bg-mascom-red" aria-hidden="true"></span>Business. Creative. Digital. Closer to home.</p></div>
+        </div>
+      </div>
+    </section>
+    <div class="border-y border-ink/10 bg-mascom-yellow"><div class="site-container about-purpose-strip grid gap-0 sm:grid-cols-3"><p><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-company"/></svg>Business support</p><p><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-design"/></svg>Design &amp; print</p><p><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-wifi"/></svg>Digital &amp; mobile</p></div></div>
+
+    <section id="service-catalogue" class="section-space site-container" aria-labelledby="catalogue-title">
+      <div class="reveal flex flex-col justify-between gap-6 md:flex-row md:items-end"><div><p class="eyebrow mb-5"><span class="section-dot" aria-hidden="true"></span>FIND YOUR STARTING POINT</p><h2 id="catalogue-title" class="section-title">What do you need<br>a hand with?</h2></div><p class="max-w-85 text-[16px] leading-[1.85] text-muted">Explore six service groups. Open a preparation guide, then tell us what you have in mind.</p></div>
+      <div class="reveal mt-9 flex flex-wrap items-center justify-between gap-4 border-b border-ink/10 pb-6"><div class="flex flex-wrap gap-2" role="group" aria-label="Filter services"><button type="button" class="filter-button is-active" data-filter="all" aria-controls="service-grid" aria-pressed="true">All services <span>06</span></button><button type="button" class="filter-button" data-filter="business" aria-controls="service-grid" aria-pressed="false">Business support</button><button type="button" class="filter-button" data-filter="creative" aria-controls="service-grid" aria-pressed="false">Design &amp; print</button><button type="button" class="filter-button" data-filter="digital" aria-controls="service-grid" aria-pressed="false">Digital &amp; mobile</button></div><span id="filter-status" class="text-[12px] text-muted" role="status" aria-live="polite">6 services to explore</span></div>
+      <div id="service-grid" class="mt-7 grid gap-4 md:grid-cols-2 lg:grid-cols-3"><article id="business-registration" class="service-card services-detail-card reveal" data-category="business">
+  <div class="flex items-center justify-between gap-3"><span class="service-icon"><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-company"/></svg></span><span class="card-number">01 / BUSINESS</span></div>
+  <h3>Business registration</h3><p>Give your business idea a clearer starting point. Ask about the steps to make it official.</p><ul><li>Company & business registration support</li><li>Secretary appointment enquiries</li><li>Share certificates & company changes</li></ul>
+  <details class="service-preparation"><summary>What to prepare <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-plus"/></svg></summary><ul><li>Your proposed business name and a short description of what it will do.</li><li>Details of any existing registration. Confirm the exact documents needed before sharing them.</li></ul></details>
+  <a class="service-action" href="contact.html?service=Business%20registration#enquiry">Ask about registration<span><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-up-right"/></svg></span></a>
+</article>
+<article id="graphic-design" class="service-card services-detail-card reveal" data-category="creative">
+  <div class="flex items-center justify-between gap-3"><span class="service-icon"><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-design"/></svg></span><span class="card-number">02 / CREATIVE</span></div>
+  <h3>Graphic design</h3><p>Make your idea easier to see, understand and remember. Start with what you want to say.</p><ul><li>Logos & business cards</li><li>Posters, flyers & banners</li><li>Invitations & event programmes</li></ul>
+  <details class="service-preparation"><summary>What to prepare <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-plus"/></svg></summary><ul><li>Your wording, preferred style and any existing logo or brand colours.</li><li>The size, format and deadline. Confirm the number of concepts and revisions in your quote.</li></ul></details>
+  <a class="service-action" href="contact.html?service=Graphic%20design#enquiry">Discuss your design<span><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-up-right"/></svg></span></a>
+</article>
+<article id="print-documents" class="service-card services-detail-card reveal" data-category="creative">
+  <div class="flex items-center justify-between gap-3"><span class="service-icon"><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-print"/></svg></span><span class="card-number">03 / EVERYDAY</span></div>
+  <h3>Print & documents</h3><p>From a single document to materials for your next opportunity. Get the details ready for print.</p><ul><li>Printing & photocopying</li><li>Scanning & typing</li><li>Document & tender compilation support</li></ul>
+  <details class="service-preparation"><summary>What to prepare <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-plus"/></svg></summary><ul><li>A print-ready file where possible, page count and number of copies.</li><li>Your paper size, colour preference and deadline. Ask which paper and finishing options are available.</li></ul></details>
+  <a class="service-action" href="contact.html?service=Print%20%26%20document%20services#enquiry">Ask for a print quote<span><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-up-right"/></svg></span></a>
+</article>
+<article id="business-support" class="service-card services-detail-card reveal" data-category="business">
+  <div class="flex items-center justify-between gap-3"><span class="service-icon"><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-document"/></svg></span><span class="card-number">04 / BUSINESS</span></div>
+  <h3>Business support</h3><p>Put your plans, information and next decisions into a more useful shape.</p><ul><li>Business plans & company profiles</li><li>Budgets & financial projections</li><li>Annual returns & tax enquiries</li></ul>
+  <details class="service-preparation"><summary>What to prepare <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-plus"/></svg></summary><ul><li>What the document is for and who will read it.</li><li>Your business information and any relevant figures. Ask which records are required for the specific task.</li></ul></details>
+  <a class="service-action" href="contact.html?service=Business%20support#enquiry">Discuss your business needs<span><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-up-right"/></svg></span></a>
+</article>
+<article id="internet-digital" class="service-card services-detail-card reveal" data-category="digital">
+  <div class="flex items-center justify-between gap-3"><span class="service-icon"><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-wifi"/></svg></span><span class="card-number">05 / DIGITAL</span></div>
+  <h3>Internet & digital skills</h3><p>Get a helping hand with the things you need to do online, one task at a time.</p><ul><li>Internet & email assistance</li><li>Online application support</li><li>Computer awareness enquiries</li></ul>
+  <details class="service-preparation"><summary>What to prepare <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-plus"/></svg></summary><ul><li>The application link or a description of the online task, plus any deadline.</li><li>Confirm the needed documents first. Enter your own passwords and one-time codes.</li></ul></details>
+  <a class="service-action" href="contact.html?service=Internet%20%26%20digital%20skills#enquiry">Ask for digital support<span><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-up-right"/></svg></span></a>
+</article>
+<article id="mobile-services" class="service-card services-detail-card reveal" data-category="digital">
+  <div class="flex items-center justify-between gap-3"><span class="service-icon"><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-phone"/></svg></span><span class="card-number">06 / CONNECTED</span></div>
+  <h3>Mobile services</h3><p>Ask about support for your everyday Mascom mobile needs and the steps involved.</p><ul><li>Mascom SIM card enquiries</li><li>SIM replacement assistance enquiries</li><li>MyZaka & internet settings enquiries</li></ul>
+  <details class="service-preparation"><summary>What to prepare <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-plus"/></svg></summary><ul><li>Your device and a description of the issue or service you need.</li><li>Confirm availability and identification requirements with the centre. Keep your PIN and one-time codes private.</li></ul></details>
+  <a class="service-action" href="contact.html?service=Mobile%20services#enquiry">Ask about mobile services<span><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-up-right"/></svg></span></a>
+</article></div>
+      <p class="mt-6 max-w-180 text-[12px] leading-[1.8] text-muted">Confirm current availability, requirements, fees and turnaround for your request. Registration and application decisions are made by the relevant authority.</p>
+    </section>
+
+    <section class="site-container pb-18 sm:pb-24" aria-labelledby="essentials-title"><div class="services-essentials reveal grid overflow-hidden rounded-[1.5rem] bg-ink text-white lg:grid-cols-[1fr_1fr]">
+      <div class="p-7 sm:p-10 lg:p-12"><p class="eyebrow mb-6 text-mascom-yellow">STARTING A BUSINESS?</p><h2 id="essentials-title" class="font-display text-[35px] font-extrabold leading-[1.14] tracking-[-.045em] sm:text-[44px]">One idea.<br>A few <span class="text-mascom-yellow">good<br>first steps.</span></h2><p class="mt-6 max-w-100 text-[16px] leading-[1.9] text-white/70">You may need registration support, a logo, a company profile and something to put in a customer's hands. Talk through the essentials before deciding what to do first.</p><a class="btn btn-yellow mt-8" href="contact.html?service=Business%20support#enquiry">Plan my business essentials <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-up-right"/></svg></a></div>
+      <div class="services-essentials-list p-7 sm:p-10 lg:p-12"><div><span>01</span><div><h3>A clear starting point.</h3><p>Discuss your business idea and the registration support you need.</p></div><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-company"/></svg></div><div><span>02</span><div><h3>A look of your own.</h3><p>Explore a logo, company profile and materials that explain your business.</p></div><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-design"/></svg></div><div><span>03</span><div><h3>Ready for the next conversation.</h3><p>Ask about business cards, flyers and print-ready documents.</p></div><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-print"/></svg></div><p class="text-[12px] leading-[1.8] text-white/60">Each service is quoted for your needs. Choose only what helps your next step.</p></div>
+    </div></section>
+
+    <section class="border-y border-ink/10 bg-white py-16 sm:py-22" aria-labelledby="work-title"><div class="site-container"><div class="reveal flex flex-col justify-between gap-6 md:flex-row md:items-end"><div><p class="eyebrow mb-5"><span class="section-dot" aria-hidden="true"></span>A CLOSER LOOK</p><h2 id="work-title" class="section-title">The work.<br>The place behind it.</h2></div><a class="link-arrow" href="about.html">Get to know your centre <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-arrow"/></svg></a></div><div class="mt-10 grid gap-6 md:grid-cols-2"><div class="reveal"><figure class="about-photo services-gallery-photo" aria-labelledby="print-photo-caption">
+    <div class="about-photo-media">
+      <!-- REAL PHOTO SLOT 05: replace the following .photo-placeholder div and its contents with:
+      <img src="photos/services-print-work.jpg" alt="Describe the real photo here" width="1200" height="900" loading="lazy" decoding="async">
+      Keep the media wrapper and caption. Use a genuine photo with permission. -->
+      <div class="photo-placeholder"><span class="photo-slot-number" aria-hidden="true">05 / PRINT WORK</span><svg class="icon photo-camera" aria-hidden="true"><use href="#i-camera"/></svg><p class="photo-placeholder-title">Ideas you can<br>put your hands on.</p><span class="photo-placeholder-note">Space for a real print work photo</span><span class="photo-corner photo-corner-tl" aria-hidden="true"></span><span class="photo-corner photo-corner-br" aria-hidden="true"></span></div>
+    </div>
+    <figcaption id="print-photo-caption" class="about-photo-caption"><span>DESIGN & PRINT / REAL WORK FROM THE CENTRE</span><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-up-right"/></svg></figcaption>
+  </figure></div><div class="reveal"><figure class="about-photo services-gallery-photo" aria-labelledby="digital-photo-caption">
+    <div class="about-photo-media">
+      <!-- REAL PHOTO SLOT 06: replace the following .photo-placeholder div and its contents with:
+      <img src="photos/services-digital-workspace.jpg" alt="Describe the real photo here" width="1200" height="900" loading="lazy" decoding="async">
+      Keep the media wrapper and caption. Use a genuine photo with permission. -->
+      <div class="photo-placeholder"><span class="photo-slot-number" aria-hidden="true">06 / DIGITAL WORKSPACE</span><svg class="icon photo-camera" aria-hidden="true"><use href="#i-camera"/></svg><p class="photo-placeholder-title">A place to<br>get things done.</p><span class="photo-placeholder-note">Space for a real digital workspace photo</span><span class="photo-corner photo-corner-tl" aria-hidden="true"></span><span class="photo-corner photo-corner-br" aria-hidden="true"></span></div>
+    </div>
+    <figcaption id="digital-photo-caption" class="about-photo-caption"><span>DIGITAL SUPPORT / THE CENTRE WORKSPACE</span><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-up-right"/></svg></figcaption>
+  </figure></div></div></div></section>
+
+    <section class="section-space site-container" aria-labelledby="before-title"><div class="grid gap-10 lg:grid-cols-[.85fr_1.15fr] lg:gap-20"><div class="reveal"><p class="eyebrow mb-5"><span class="section-dot" aria-hidden="true"></span>A FEW USEFUL DETAILS</p><h2 id="before-title" class="section-title">Before we<br>get started.</h2><p class="mt-6 max-w-85 text-[16px] leading-[1.9] text-muted">A clear brief makes it easier to agree on the right service, the cost and what happens next.</p><a class="link-arrow mt-7" href="contact.html#enquiry">Prepare an enquiry <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-arrow"/></svg></a></div><div class="reveal">
+      <details class="faq-item"><summary>How do I get a price?<svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Choose the service and describe your request, including quantities, formats and any deadline. Ask for a current quote and confirm what it covers, including any separate official fees. No fixed prices are listed here.</p></details>
+      <details class="faq-item"><summary>How long will my request take?<svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Turnaround depends on the task, availability and whether your files or information are ready. Share your deadline before agreeing to the work. Applications may also depend on another organisation's processing time.</p></details>
+      <details class="faq-item"><summary>Can I combine a few services?<svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Yes, you can enquire about several services together, such as a logo and business cards. List what you need and confirm the availability, scope and quote for each item with the centre.</p></details>
+      <details class="faq-item"><summary>Can I upload documents or pay here?<svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>This website preview lets you prepare an enquiry to copy or save. It does not upload documents, take payments or send your request. Agree on a suitable way to share files directly with the centre, and keep passwords and PINs private.</p></details>
+    </div></div></section>
+
+    <section class="bg-mascom-yellow py-14 sm:py-18" aria-labelledby="services-next-title"><div class="site-container flex flex-col justify-between gap-7 md:flex-row md:items-center"><div class="reveal"><p class="eyebrow mb-4">YOUR NEXT MOVE STARTS RIGHT HERE</p><h2 id="services-next-title" class="section-title">Tell us what<br>you have in mind.</h2><p class="mt-5 max-w-110 text-[15px] leading-[1.8] text-ink/75">Pick a service, add a few details and prepare your enquiry.</p></div><div class="reveal flex flex-col items-start gap-4"><a class="btn btn-dark" href="contact.html#enquiry">Let's get started <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-up-right"/></svg></a><a class="link-arrow" href="#service-catalogue">Back to services <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div></section>
+  </main>
+  <footer class="border-t-4 border-mascom-yellow bg-ink text-white"><div class="site-container"><div class="flex flex-col justify-between gap-8 border-b border-white/15 py-10 sm:flex-row sm:items-center"><a class="brand flex items-center gap-3" href="index.html" aria-label="Mmadinare Kitsong Centre home"><span class="brand-mark" aria-hidden="true">mk<span></span></span><span class="font-display text-[21px] font-extrabold leading-none tracking-tight">mmadinare.<span class="mt-1.5 block font-sans text-[9px] font-semibold tracking-[.25em]">KITSONG CENTRE</span></span></a><p class="font-display text-[18px] font-semibold tracking-tight text-white/70">Local support. More possibilities.</p><a class="link-arrow text-white" href="#services-home">Back to top <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-up-right"/></svg></a></div><div class="flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-white/15 py-5 text-[12px] text-white/75"><a class="about-text-link" href="index.html">Home</a><a class="about-text-link" href="services.html" aria-current="page">Services</a><a class="about-text-link" href="about.html">Our centre</a><a class="about-text-link" href="index.html#questions">FAQs</a><a class="about-text-link" href="contact.html">Contact</a><a class="about-text-link" href="contact.html#enquiry">Enquiries</a></div><div class="flex flex-col justify-between gap-3 py-6 text-[10px] text-white/50 sm:flex-row"><p>&copy; <span id="year">2026</span> Mmadinare Kitsong Centre. Website concept.</p><p>Made by <span class="font-semibold text-white/80">Flexxy Labs</span></p></div></div></footer>
+</body>
+</html>

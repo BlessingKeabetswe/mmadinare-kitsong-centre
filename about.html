@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffe500">
+  <meta name="description" content="Get to know Mmadinare Kitsong Centre: a local place for business support, design, printing and everyday digital help in Mmadinare, Botswana.">
+  <title>Our centre | Mmadinare Kitsong Centre</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tailwind.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="about-page bg-paper font-sans text-ink antialiased selection:bg-mascom-yellow selection:text-ink">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-up-right" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-company" viewBox="0 0 24 24"><path d="M4 21V5l8-3v19M12 8h8v13M2 21h20M7 7h2m-2 4h2m-2 4h2m6-3h2m-2 4h2"/></symbol>
+    <symbol id="i-document" viewBox="0 0 24 24"><path d="M14 3H5v18h14V8l-5-5Zm0 0v5h5M8 12h8m-8 4h5"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2 8a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0M8.5 16a5.5 5.5 0 0 1 7 0"/><circle cx="12" cy="20" r=".7"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 6h4l2-3h4l2 3h4v14H4z"/><circle cx="12" cy="12" r="4"/></symbol>
+    <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M3 21v-4a6 6 0 0 1 12 0v4M16 4a3 3 0 0 1 0 6m2 4a5 5 0 0 1 3 5v2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  </defs></svg>
+
+  <div class="bg-ink text-white"><div class="site-container flex min-h-10 flex-wrap items-center justify-between gap-x-4 gap-y-2 py-2 text-[10px] font-medium tracking-wide sm:text-[11px]">
+    <span class="flex items-center gap-2"><svg class="icon h-3.5 w-3.5 text-mascom-yellow" aria-hidden="true"><use href="#i-pin"/></svg>Local support. Mmadinare, Botswana.</span>
+    <div class="flex items-center gap-4"><span class="text-white/65">Design preview</span><span class="h-3 w-px bg-white/20" aria-hidden="true"></span><button id="motion-toggle" type="button" class="motion-toggle flex items-center gap-2" aria-pressed="false" aria-label="Turn animations on"><span class="motion-bars" aria-hidden="true"><i></i><i></i><i></i></span><span id="motion-label">Motion off</span></button></div>
+  </div></div>
+  <header id="site-header" class="sticky top-0 z-50 border-b border-ink/8 bg-paper/95 backdrop-blur-lg">
+    <div class="site-container flex min-h-22 items-center justify-between gap-6">
+      <a class="brand flex shrink-0 items-center gap-3" href="index.html" aria-label="Mmadinare Kitsong Centre home"><span class="brand-mark" aria-hidden="true">mk<span></span></span><span class="font-display text-[17px] font-extrabold leading-none tracking-[-.7px] sm:text-[21px]">mmadinare.<span class="mt-1.5 block font-sans text-[8px] font-semibold tracking-[.25em] sm:text-[9px]">KITSONG CENTRE</span></span></a>
+      <nav class="hidden items-center gap-7 text-[14px] font-semibold lg:flex" aria-label="Main navigation"><a class="nav-link" href="services.html">Services</a><a class="nav-link" href="index.html#how-it-works">How it works</a><a class="nav-link" href="about.html" aria-current="page">Our centre</a><a class="nav-link" href="index.html#questions">FAQs</a><a class="nav-link" href="contact.html">Contact</a></nav>
+      <a class="btn btn-dark hidden sm:inline-flex" href="contact.html#enquiry">Let's get started <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+      <button id="menu-toggle" type="button" class="flex h-11 w-11 flex-col items-center justify-center gap-1.5 rounded-full border border-ink/15 lg:hidden" aria-expanded="false" aria-controls="mobile-navigation" aria-label="Open menu"><span class="menu-line h-px w-4 bg-ink"></span><span class="menu-line h-px w-4 bg-ink"></span></button>
+    </div>
+    <nav id="mobile-navigation" class="border-t border-ink/10 bg-paper px-6 py-5 lg:hidden" aria-label="Mobile navigation" hidden><div class="mx-auto flex max-w-7xl flex-col gap-1"><a href="services.html">Services</a><a href="index.html#how-it-works">How it works</a><a href="about.html" aria-current="page">Our centre</a><a href="index.html#questions">FAQs</a><a href="contact.html">Contact</a><a href="contact.html#enquiry">Let's get started &nearr;</a></div></nav>
+  </header>
+
+  <main id="main">
+    <section id="about-home" class="about-hero">
+      <div class="site-container">
+        <nav class="pt-7 text-[12px] text-muted" aria-label="Breadcrumb"><ol class="flex items-center gap-3"><li><a class="about-text-link" href="index.html">Home</a></li><li aria-hidden="true">/</li><li aria-current="page">Our centre</li></ol></nav>
+        <div class="grid items-center gap-12 pt-10 pb-14 sm:pt-12 sm:pb-18 lg:min-h-155 lg:grid-cols-[1fr_1fr] lg:gap-16">
+          <div class="relative z-10">
+            <p class="eyebrow hero-enter flex items-center gap-2.5"><span class="h-2 w-2 bg-mascom-red" aria-hidden="true"></span>GET TO KNOW YOUR CENTRE</p>
+            <h1 class="about-title hero-enter mt-6 font-display font-extrabold tracking-[-.065em]" style="--enter-delay:80ms">Local roots.<br>Room to<br><span class="highlight-word">grow.<svg viewBox="0 0 250 18" aria-hidden="true"><path d="M5 12Q125-3 245 7"/></svg></span></h1>
+            <p class="hero-enter mt-8 max-w-105 text-[16px] leading-[1.9] text-muted" style="--enter-delay:160ms">A business idea. An application. Something you need to put on paper. Mmadinare Kitsong Centre brings practical help closer to home.</p>
+            <div class="hero-enter mt-8 flex flex-wrap items-center gap-5" style="--enter-delay:240ms"><a class="btn btn-yellow" href="services.html">See how we can help <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="link-arrow" href="#our-story">Our story <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+          </div>
+          <div class="about-hero-photo hero-enter" style="--enter-delay:160ms">
+            <div class="about-photo-stage" data-motion-scene>
+              <div class="about-photo-drift">
+                <figure class="about-photo about-photo-exterior" data-photo-tilt aria-labelledby="exterior-caption">
+                  <div class="about-photo-media">
+                    <!-- REAL PHOTO SLOT 1: replace the .photo-placeholder div with:
+                    <img src="photos/centre-exterior.jpg" alt="Entrance and sign at Mmadinare Kitsong Centre" width="1200" height="1350" fetchpriority="high">
+                    Use the actual centre's photo and update the alt text to describe it. -->
+                    <div class="photo-placeholder">
+                      <span class="photo-slot-number" aria-hidden="true">01 / THE CENTRE</span>
+                      <svg class="icon photo-camera" aria-hidden="true"><use href="#i-camera"/></svg>
+                      <p class="photo-placeholder-title">Our centre.<br>Your next step.</p>
+                      <span class="photo-placeholder-note">Space for a real exterior photo</span>
+                      <span class="photo-corner photo-corner-tl" aria-hidden="true"></span><span class="photo-corner photo-corner-br" aria-hidden="true"></span>
+                    </div>
+                  </div>
+                  <figcaption id="exterior-caption" class="about-photo-caption"><span class="flex items-center gap-2"><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-pin"/></svg>MMADINARE, BOTSWANA</span><span class="photo-caption-dot" aria-hidden="true"></span></figcaption>
+                </figure>
+              </div>
+            </div>
+            <p class="mt-5 flex items-center gap-2 text-[12px] font-medium text-muted"><span class="h-px w-7 bg-mascom-red" aria-hidden="true"></span>Real people. Everyday possibilities.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="border-y border-ink/10 bg-mascom-yellow"><div class="site-container about-purpose-strip grid gap-0 sm:grid-cols-3">
+      <p><svg class="icon" aria-hidden="true"><use href="#i-company"/></svg>For your business.</p><p><svg class="icon" aria-hidden="true"><use href="#i-document"/></svg>For your next opportunity.</p><p><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg>For everyday life.</p>
+    </div></div>
+
+    <section id="our-story" class="section-space site-container">
+      <div class="grid items-center gap-10 lg:grid-cols-[.95fr_1fr] lg:gap-20">
+        <figure class="about-photo about-photo-workspace reveal" aria-labelledby="workspace-caption">
+          <div class="about-photo-media">
+            <!-- REAL PHOTO SLOT 2: replace the .photo-placeholder div with:
+            <img src="photos/centre-workspace.jpg" alt="Describe the real workspace shown here" width="1200" height="1050" loading="lazy" decoding="async">
+            Keep the original figure and caption. -->
+            <div class="photo-placeholder"><span class="photo-slot-number" aria-hidden="true">02 / THE SPACE</span><svg class="icon photo-camera" aria-hidden="true"><use href="#i-camera"/></svg><p class="photo-placeholder-title">Where ideas<br>get going.</p><span class="photo-placeholder-note">Space for a real workspace photo</span><span class="photo-corner photo-corner-tl" aria-hidden="true"></span><span class="photo-corner photo-corner-br" aria-hidden="true"></span></div>
+          </div>
+          <figcaption id="workspace-caption" class="about-photo-caption"><span>A LITTLE SUPPORT. A NEW POSSIBILITY.</span><svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-up-right"/></svg></figcaption>
+        </figure>
+        <div class="reveal">
+          <p class="eyebrow mb-5"><span class="section-dot" aria-hidden="true"></span>OUR PURPOSE</p>
+          <h2 class="section-title">A practical place<br>to move forward.</h2>
+          <p class="mt-6 text-[16px] leading-[1.9] text-muted">Sometimes the next step is small: print a document, send an application or put an idea into words. Sometimes it's bigger: give a business a name, a plan and a look of its own.</p>
+          <p class="mt-4 text-[16px] leading-[1.9] text-muted">Our purpose is to make those steps easier to take in Mmadinare. We bring business support, design, printing and digital assistance together, so you have a local place to start.</p>
+          <p class="mt-4 text-[16px] leading-[1.9] text-muted">You bring the goal. We help you understand the task, what to prepare and what comes next.</p>
+          <a class="link-arrow mt-7" href="index.html#how-it-works">See how it works <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="border-y border-ink/10 bg-white py-16 sm:py-22" aria-labelledby="people-title"><div class="site-container">
+      <div class="reveal flex flex-col justify-between gap-6 md:flex-row md:items-end"><div><p class="eyebrow mb-5"><span class="section-dot" aria-hidden="true"></span>THERE'S A PLACE FOR YOUR NEXT STEP</p><h2 id="people-title" class="section-title">What brings you here?</h2></div><p class="max-w-80 text-[16px] leading-[1.8] text-muted">Different goals. The same need for a little practical support.</p></div>
+      <div class="mt-10 grid gap-4 md:grid-cols-3">
+        <article class="about-audience-card reveal"><div class="flex items-center justify-between"><span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-company"/></svg></span><span class="card-number">01 / BUSINESS</span></div><h3>Building something?</h3><p>From registration enquiries to a logo, a business plan or your first printed materials. Start with where you are.</p><a class="link-arrow" href="services.html?category=business#service-catalogue">Explore business services <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-up-right"/></svg></a></article>
+        <article class="about-audience-card reveal"><div class="flex items-center justify-between"><span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-document"/></svg></span><span class="card-number">02 / OPPORTUNITIES</span></div><h3>Preparing for what's next?</h3><p>An application to complete. Documents to type, scan or print. Get your materials ready for the next opportunity.</p><a class="link-arrow" href="services.html?category=creative#service-catalogue">Explore document services <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-up-right"/></svg></a></article>
+        <article class="about-audience-card reveal"><div class="flex items-center justify-between"><span class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg></span><span class="card-number">03 / EVERYDAY</span></div><h3>Need a digital hand?</h3><p>Ask about internet, email, online applications and mobile services. Tell us what you're trying to get done.</p><a class="link-arrow" href="services.html?category=digital#service-catalogue">Explore digital services <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-up-right"/></svg></a></article>
+      </div>
+    </div></section>
+
+    <section class="section-space site-container" aria-labelledby="approach-title">
+      <div class="grid gap-12 lg:grid-cols-[.85fr_1.15fr] lg:gap-20">
+        <div class="reveal"><p class="eyebrow mb-5"><span class="section-dot" aria-hidden="true"></span>THE WAY WE APPROACH IT</p><h2 id="approach-title" class="section-title">A conversation.<br>A clear next step.</h2><p class="mt-6 max-w-85 text-[16px] leading-[1.9] text-muted">You don't need to know every requirement before you ask. A useful starting point is simply telling us what you want to achieve.</p><a class="link-arrow mt-7" href="contact.html#enquiry">Tell us what you need <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+        <div class="about-principles">
+          <article class="about-principle reveal"><span class="about-principle-number">01</span><div><h3>Start with your goal.</h3><p>Explain the task, share your idea and mention any deadline. We can then discuss which service fits.</p></div><svg class="icon" aria-hidden="true"><use href="#i-people"/></svg></article>
+          <article class="about-principle reveal"><span class="about-principle-number">02</span><div><h3>Get clear on the details.</h3><p>Confirm availability, requirements, cost and turnaround before work begins. Ask about any separate official fees.</p></div><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></article>
+          <article class="about-principle reveal"><span class="about-principle-number">03</span><div><h3>Keep the outcome in view.</h3><p>Agree on what needs to be prepared and review the details together. Application decisions remain with the relevant authority.</p></div><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="site-container pb-18 sm:pb-24" aria-labelledby="team-title">
+      <div class="about-team-panel reveal grid overflow-hidden rounded-[1.5rem] border border-ink/10 bg-white md:grid-cols-[1fr_1fr]">
+        <figure class="about-photo about-photo-team" aria-labelledby="team-caption">
+          <div class="about-photo-media">
+            <!-- REAL PHOTO SLOT 3: replace the .photo-placeholder div with:
+            <img src="photos/centre-team.jpg" alt="Describe the actual team photo" width="1200" height="900" loading="lazy" decoding="async">
+            Use a genuine photo with permission from everyone pictured. -->
+            <div class="photo-placeholder"><span class="photo-slot-number" aria-hidden="true">03 / THE PEOPLE</span><svg class="icon photo-camera" aria-hidden="true"><use href="#i-camera"/></svg><p class="photo-placeholder-title">The people<br>behind the help.</p><span class="photo-placeholder-note">Space for a real team photo</span><span class="photo-corner photo-corner-tl" aria-hidden="true"></span><span class="photo-corner photo-corner-br" aria-hidden="true"></span></div>
+          </div>
+          <figcaption id="team-caption" class="sr-only">A real photograph of the centre's team will be added here.</figcaption>
+        </figure>
+        <div class="flex flex-col justify-center p-7 sm:p-10 lg:p-12"><p class="eyebrow mb-5"><span class="section-dot" aria-hidden="true"></span>LOCAL HELP. HUMAN CONNECTION.</p><h2 id="team-title" class="section-title">Let's start<br>with a hello.</h2><p class="mt-6 text-[16px] leading-[1.9] text-muted">Not sure which service to choose? Describe what you need in your own words. Whether it's a business task or everyday paperwork, that's enough to start a conversation.</p><a class="link-arrow mt-7 self-start" href="contact.html#enquiry">Prepare your enquiry <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+      </div>
+    </section>
+
+    <section class="about-next-step bg-mascom-yellow py-14 sm:py-18" aria-labelledby="next-title"><div class="site-container flex flex-col justify-between gap-7 md:flex-row md:items-center">
+      <div class="reveal"><p class="eyebrow mb-4">YOUR NEXT MOVE STARTS RIGHT HERE</p><h2 id="next-title" class="section-title">Bring your idea.<br>Let's find the next step.</h2><p class="mt-5 max-w-115 text-[15px] leading-[1.8] text-ink/75">Explore the services or prepare an enquiry to share with the centre.</p></div>
+      <div class="reveal flex shrink-0 flex-col items-start gap-4"><a class="btn btn-dark" href="contact.html#enquiry">Let's get started <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-up-right"/></svg></a><a class="link-arrow" href="services.html">Explore our services <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+    </div></section>
+  </main>
+
+  <footer class="border-t-4 border-mascom-yellow bg-ink text-white"><div class="site-container"><div class="flex flex-col justify-between gap-8 border-b border-white/15 py-10 sm:flex-row sm:items-center"><a class="brand flex items-center gap-3" href="index.html" aria-label="Mmadinare Kitsong Centre home"><span class="brand-mark" aria-hidden="true">mk<span></span></span><span class="font-display text-[21px] font-extrabold leading-none tracking-tight">mmadinare.<span class="mt-1.5 block font-sans text-[9px] font-semibold tracking-[.25em]">KITSONG CENTRE</span></span></a><p class="font-display text-[18px] font-semibold tracking-tight text-white/70">Local support. More possibilities.</p><a class="link-arrow text-white" href="#about-home">Back to top <svg class="icon h-4 w-4" aria-hidden="true"><use href="#i-up-right"/></svg></a></div><div class="flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-white/15 py-5 text-[12px] text-white/75"><a class="about-text-link" href="index.html">Home</a><a class="about-text-link" href="services.html">Services</a><a class="about-text-link" href="about.html" aria-current="page">Our centre</a><a class="about-text-link" href="index.html#questions">FAQs</a><a class="about-text-link" href="contact.html">Contact</a><a class="about-text-link" href="contact.html#enquiry">Enquiries</a></div><div class="flex flex-col justify-between gap-3 py-6 text-[10px] text-white/50 sm:flex-row"><p>&copy; <span id="year">2026</span> Mmadinare Kitsong Centre. Website concept.</p><p>Made by <span class="font-semibold text-white/80">Flexxy Labs</span></p></div></div></footer>
+</body>
+</html>
